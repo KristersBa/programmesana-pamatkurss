@@ -1,0 +1,6 @@
+jautajums,a,b,c,pareiza
+Cik ir 7 * 8?,54,56,64,b
+Kura funkcija nolasa JSON failu?,json.load,json.dump,print,a
+Kurš datu tips ir 3.14?,int,float,str,b
+Cik baitu ir vienā kibibaitā (KiB)?,100,1000,1024,c
+Kurš režīms pievieno rindu faila beigās?,w,r,a,c
