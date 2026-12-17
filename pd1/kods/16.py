@@ -9,7 +9,7 @@ print("PROGRAMMĒTĀJA VIZĪTKARTE")
 print("Vārds: Kristers Bārenis")
 print("Klase: 12.a klase")
 print("Intereses: Datori un programmēšana")
-print("GitHub: ZunaxFC")
+print("GitHub: KristerBa")
 
 # Darba vide
 print("Rīki: VS Code, Python, GitHub Desktop")
